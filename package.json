@@ -1,0 +1,13 @@
+{
+  "name": "patrol-call-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.23.4", "npm": "10.9.9" },
+  "packageManager": "npm@10.9.9",
+  "scripts": {
+    "test": "node --test",
+    "build": "node bin/check.js",
+    "exercise": "node bin/exercise.js"
+  }
+}
